@@ -40,7 +40,9 @@ export const LineChart: React.FC<LineChartProps> = ({
         <XAxis dataKey="month" />
         <YAxis tickFormatter={formatCurrency} />
         <Tooltip
-          formatter={(value: number) => formatCurrency(value)}
+          formatter={(value: number | undefined) =>
+            value !== undefined ? formatCurrency(value) : ""
+          }
           labelStyle={{ color: "#000" }}
         />
         <Legend />
