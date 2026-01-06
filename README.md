@@ -173,3 +173,5 @@ Created as a demonstration of modern web development practices with Next.js and 
 ---
 
 **Note**: This project uses mock data. For production use, integrate with a real API or database.
+
+# Sales-Dashboard
